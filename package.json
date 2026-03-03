@@ -1,0 +1,12 @@
+{
+  "name": "claude-playground",
+  "version": "1.0.0",
+  "description": "A sandbox project for experimenting with Claude Code",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": ["claude-code", "playground"],
+  "license": "MIT"
+}
